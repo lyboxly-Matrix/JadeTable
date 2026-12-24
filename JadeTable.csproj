@@ -1,0 +1,54 @@
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{01032A8F-A31D-4423-A63D-F8719BB0DBF6}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>JadeTable</RootNamespace>
+    <AssemblyName>JadeTable</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <StartupObject>JadeTable.Program</StartupObject>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <Optimize Condition=" '$(Configuration)' == 'Release' ">true</Optimize>
+    <DebugSymbols Condition=" '$(Configuration)' == 'Debug' ">true</DebugSymbols>
+    <ApplicationIcon>Art\Table.ico</ApplicationIcon>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System"/>
+    <Reference Include="System.Core"/>
+    <Reference Include="System.Xaml"/>
+    <Reference Include="WindowsBase"/>
+    <Reference Include="PresentationCore"/>
+    <Reference Include="PresentationFramework"/>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs"/>
+    <Compile Include="Finish.cs"/>
+    <Compile Include="Replay.cs"/>
+    <Compile Include="Analysis.cs"/>
+    <Compile Include="Sound.cs"/>
+    <Compile Include="Practice.cs"/>
+    <Compile Include="Training.cs"/>
+    <Compile Include="Dictionary.cs"/>
+    <Compile Include="Courses.cs"/>
+    <EmbeddedResource Include="Sound\TableSound.bank"><LogicalName>TableSound.bank</LogicalName></EmbeddedResource>
+    <Compile Include="Table.cs"/>
+    <Compile Include="Tiles.cs"/>
+    <Compile Include="Rules.cs"/>
+    <Compile Include="Game.cs"/>
+    <Compile Include="Guide.cs"/>
+    <Compile Include="Lessons.cs"/>
+    <None Include="GameTests.cs"/>
+    <None Include="FontPack.cs"/>
+    <Resource Include="Art\ZhiMangXing.ttf"/>
+    <Resource Include="Art\MaShanZheng.ttf"/>
+    <Resource Include="Art\ZhiMangXing-OFL.txt"/>
+    <Resource Include="Art\MaShanZheng-OFL.txt"/>
+    <None Include="Preview.cs"/>
+    <None Include="Art\Table.ico"/>
+    <EmbeddedResource Include="Art\Harbour3D.png"><LogicalName>Harbour.png</LogicalName></EmbeddedResource>
+    <EmbeddedResource Include="Art\Coach3D.png"><LogicalName>Coach.png</LogicalName></EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
+</Project>
